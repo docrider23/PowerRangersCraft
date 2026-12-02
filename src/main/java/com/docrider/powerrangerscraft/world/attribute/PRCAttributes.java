@@ -50,7 +50,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
 
     public static final DeferredHolder<Attribute, Attribute> CAPE_ROT_OLD = REGISTRY.register("cape_rotation_old",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.cape_rotation_old",
+                    "attribute.powerrangerscraftcore.cape_rotation_old",
                     0,
                     -30,
                     30
@@ -58,7 +58,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
     );
     public static final DeferredHolder<Attribute, Attribute> CAPE_ROT_NEXT = REGISTRY.register("cape_rotation_next",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.cape_rotation_next",
+                    "attribute.powerrangerscraftcore.cape_rotation_next",
                     0,
                     -30,
                     30
@@ -68,7 +68,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
 
     public static final DeferredHolder<Attribute, Attribute> CAPE_ROT = REGISTRY.register("cape_rotation",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.cape_rotation",
+                    "attribute.powerrangerscraftcore.cape_rotation",
                     0,
                     -30,
                     30
@@ -77,7 +77,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
 
     public static final DeferredHolder<Attribute, Attribute> WHEEL_ROT_OLD = REGISTRY.register("wheel_rotation_old",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.wheel_rotation_old",
+                    "attribute.powerrangerscraftcore.wheel_rotation_old",
                     0,
                     -30,
                     30
@@ -85,7 +85,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
     );
     public static final DeferredHolder<Attribute, Attribute> WHEEL_ROT_NEXT = REGISTRY.register("wheel_rotation_next",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.wheel_rotation_next",
+                    "attribute.powerrangerscraftcore.wheel_rotation_next",
                     0,
 
                     -30,
@@ -97,7 +97,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
 
     public static final DeferredHolder<Attribute, Attribute> WHEEL_ROT = REGISTRY.register("wheel_rotation",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.wheel_rotation",
+                    "attribute.powerrangerscraftcore.wheel_rotation",
                     0,
                     -30,
                     30
@@ -106,7 +106,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
 
     public static final DeferredHolder<Attribute, Attribute> BALL_ROT_OLD = REGISTRY.register("ball_rotation_old",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.cape_rotation_old",
+                    "attribute.powerrangerscraftcore.cape_rotation_old",
                     0,
                     -30,
                     30
@@ -115,7 +115,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
 
     public static final DeferredHolder<Attribute, Attribute> BALL_ROT_NEXT = REGISTRY.register("ball_rotation_next",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.ball_rotation_next",
+                    "attribute.powerrangerscraftcore.ball_rotation_next",
                     0,
                     -30,
                     30
@@ -124,7 +124,7 @@ public class PRCAttributes extends Event implements IModBusEvent {
 
     public static final DeferredHolder<Attribute, Attribute> BALL_ROT = REGISTRY.register("ball_rotation",
             () -> new RangedAttribute(
-                    "attribute.kamenridercraftcore.ball_rotation",
+                    "attribute.powerrangerscraftcore.ball_rotation",
                     0,
                     -30,
                     30

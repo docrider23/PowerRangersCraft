@@ -1,0 +1,194 @@
+{
+  "display": {
+    "icon": {
+      "id": "powerrangerscraft:psycho_ranger_logo"
+    },
+    "title": {
+      "translate": "advancements.powerrangerscraft.psycho_ranger.title"
+    },
+    "description": {
+      "translate": "advancements.powerrangerscraft.psycho_ranger.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "powerrangerscraft:in_space/space_psycho",
+  "criteria": {
+    "ranger1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_red_belt"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ranger2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_black_belt"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ranger3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_blue_belt"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ranger4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_yellow_belt"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ranger5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_pink_belt"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ranger6": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_silver_belt"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

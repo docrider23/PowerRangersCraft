@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "in_space_black",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+	"a": {
+      "item": "powerrangerscraft:lunar_lance_booster"
+    }
+  },
+  "result": {
+    "id": "powerrangerscraft:astro_blaster"
+  }
+}

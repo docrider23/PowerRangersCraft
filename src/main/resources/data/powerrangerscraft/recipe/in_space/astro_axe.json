@@ -1,6 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
-  "group": "in_space_red",
+  "group": "in_space_blue",
   "pattern": [
     "aaa",
     "aba",
@@ -8,16 +8,16 @@
   ],
   "key": {
     "a": {
-      "item": "powerrangerscraft:in_space_logo"
+      "item": "powerrangerscraft:data_card"
     },
 	"b": {
-	  "item": "powerrangerscraft:red_data_card"
-	},
+      "item": "powerrangerscraft:blue_data_card"
+    },
 	"c": {
       "item": "powerrangerscraft:base_sword"
     }
   },
   "result": {
-    "id": "powerrangerscraft:astro_blaster_1"
+    "id": "powerrangerscraft:astro_axe"
   }
 }

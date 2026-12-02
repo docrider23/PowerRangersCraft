@@ -1,5 +1,6 @@
 package com.docrider.powerrangerscraft;
 
+import com.docrider.powerrangerscraft.attachments.AttachmentTypes;
 import com.docrider.powerrangerscraft.blocks.entity.ModBlockEntities;
 import com.docrider.powerrangerscraft.blocks.entity.renderer.SwordStatueBlockEntityRenderer;
 import com.docrider.powerrangerscraft.client.KeyBindings;
@@ -138,6 +139,7 @@ public class PowerRangersCraftCore {
         ModRecipes.register(modEventBus);
 
         PRCAttributes.REGISTRY.register(modEventBus);
+        AttachmentTypes.REGISTRY.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -257,6 +259,9 @@ public class PowerRangersCraftCore {
             event.registerEntityRenderer(MobsCore.CHROMITES.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.PIRANHATRONS.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.BLUE_SENTURION_EVIL.get(), BasicEntityRenderer::new);
+
+            event.registerEntityRenderer(MobsCore.CRATERITE.get(), BasicEntityRenderer::new);
+            event.registerEntityRenderer(MobsCore.PSYCHO_RANGER.get(), BasicEntityRenderer::new);
 
             event.registerEntityRenderer(MobsCore.SWABBIES.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.STINGWINGERS.get(), BasicEntityRenderer::new);

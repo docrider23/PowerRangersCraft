@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "in_space_red",
+  "pattern": [
+    "aca",
+    "cbc",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "powerrangerscraft:red_data_card"
+    },
+    "b": {
+      "item": "powerrangerscraft:spiral_saber_booster"
+    },
+    "c": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "result": {
+    "id": "powerrangerscraft:spiral_saber_booster_twin_barrel"
+  }
+}

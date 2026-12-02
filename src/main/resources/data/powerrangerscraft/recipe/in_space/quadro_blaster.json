@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "in_space",
+  "ingredients": [
+    {
+      "item": "powerrangerscraft:lunar_lance"
+    },
+    {
+      "item": "powerrangerscraft:astro_axe"
+    },
+    {
+      "item": "powerrangerscraft:star_slinger"
+    },
+    {
+      "item": "powerrangerscraft:satellite_stunner"
+    }
+  ],
+  "result": {
+    "id": "powerrangerscraft:quadro_blaster"
+  }
+}

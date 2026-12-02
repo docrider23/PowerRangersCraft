@@ -1,0 +1,188 @@
+{
+  "display": {
+    "icon": {
+      "id": "powerrangerscraft:in_space_logo"
+    },
+    "title": {
+      "translate": "advancements.powerrangerscraft.psycho_space.title"
+    },
+    "description": {
+      "translate": "advancements.powerrangerscraft.psycho_space.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "powerrangerscraft:in_space/psycho_ranger",
+  "criteria": {
+    "ranger1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_red_belt"
+              ],
+              "predicates": {
+                "minecraft:custom_data": "{slot_tex1:\"powerrangerscraft:red_data_card_psycho\"}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ranger2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_black_belt"
+              ],
+              "predicates": {
+                "minecraft:custom_data": "{slot_tex1:\"powerrangerscraft:black_data_card_psycho\"}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ranger3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_blue_belt"
+              ],
+              "predicates": {
+                "minecraft:custom_data": "{slot_tex1:\"powerrangerscraft:blue_data_card_psycho\"}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ranger4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_yellow_belt"
+              ],
+              "predicates": {
+                "minecraft:custom_data": "{slot_tex1:\"powerrangerscraft:yellow_data_card_psycho\"}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ranger5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:psycho_pink_belt"
+              ],
+              "predicates": {
+                "minecraft:custom_data": "{slot_tex1:\"powerrangerscraft:pink_data_card_psycho\"}"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ranger1",
+      "ranger2",
+      "ranger3",
+      "ranger4",
+      "ranger5"
+    ]
+  ]
+}

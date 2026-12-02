@@ -5,6 +5,7 @@ import com.docrider.powerrangerscraft.entity.ally.*;
 import com.docrider.powerrangerscraft.entity.bikes.DinoCycleEntity;
 import com.docrider.powerrangerscraft.entity.boss.*;
 import com.docrider.powerrangerscraft.entity.footsoldier.*;
+import com.docrider.powerrangerscraft.entity.projectile.BaseProjectileEntity;
 import com.docrider.powerrangerscraft.entity.projectile.ShurikenProjectileEntity;
 import com.docrider.powerrangerscraft.entity.projectile.WeaponProjectileEntity;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -69,6 +70,17 @@ public class MobsCore {public static final DeferredRegister.Items ITEMS = Deferr
             () -> new DeferredSpawnEggItem(BLUE_SENTURION_EVIL, 0x1323af, 0xffffff, new Item.Properties()));
     
     //06 In Space
+    public static final DeferredHolder<EntityType<?>, EntityType<CrateriteEntity>> CRATERITE = MOBLIST.register("craterite",
+            () -> EntityType.Builder.of(CrateriteEntity::new, MobCategory.MONSTER).sized(0.6F, 1.95F).clientTrackingRange(8).build(PowerRangersCraftCore.MODID + ":craterite"));
+
+    public static final DeferredItem<DeferredSpawnEggItem> CRATERITE_SPAWN_EGG = ITEMS.register("craterite_spawn_egg",
+            () -> new DeferredSpawnEggItem(CRATERITE,0xffffff, 0x151515, new Item.Properties()));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<PsychoRangerEntity>> PSYCHO_RANGER = MOBLIST.register("psycho_ranger",
+            () -> EntityType.Builder.of(PsychoRangerEntity::new, MobCategory.MONSTER).sized(0.6F, 1.95F).clientTrackingRange(8).build(PowerRangersCraftCore.MODID + ":psycho_ranger"));
+
+    public static final DeferredItem<DeferredSpawnEggItem> PSYCHO_RANGER_SPAWN_EGG = ITEMS.register("psycho_ranger_spawn_egg",
+            () -> new DeferredSpawnEggItem(PSYCHO_RANGER,0xffffff, 0x151515, new Item.Properties()));
 
     //07 Lost Galaxy
     public static final DeferredHolder<EntityType<?>, EntityType<SwabbiesEntity>> SWABBIES = MOBLIST.register("swabbies",
@@ -311,6 +323,10 @@ public class MobsCore {public static final DeferredRegister.Items ITEMS = Deferr
     public static final DeferredHolder<EntityType<?>, EntityType<ShurikenProjectileEntity>> SHURIKEN_PROJECTILE =
             MOBLIST.register("shuriken_projectile",() -> EntityType.Builder.<ShurikenProjectileEntity>of(ShurikenProjectileEntity::new, MobCategory.MISC)
                     .sized(1F, 1F).clientTrackingRange(8).build(PowerRangersCraftCore.MODID + ":shuriken_projectile"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<BaseProjectileEntity>> BASE_PROJECTILE =
+            MOBLIST.register("base_projectile", () -> EntityType.Builder.<BaseProjectileEntity>of(BaseProjectileEntity::new, MobCategory.MISC)
+                    .sized(0.2F, 0.2F).noSave().build(PowerRangersCraftCore.MODID + ":base_projectile"));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

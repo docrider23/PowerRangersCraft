@@ -1,6 +1,6 @@
 {
 	"name": "Astro Blaster",
-	"icon": "powerrangerscraft:astro_blaster_combo",
+	"icon": "powerrangerscraft:astro_blaster",
 	"category": "powerrangerscraft:in_space/arsenal",
 	"sortnum": 0,
 	"pages": [
@@ -11,22 +11,22 @@
 		},
 		{
 			"type": "patchouli:crafting",
-			"recipe": "powerrangerscraft:in_space/astro_blaster_1",
-			"item": "powerrangerscraft:astro_blaster_1",
+			"recipe": "powerrangerscraft:in_space/astro_magnum",
+			"item": "powerrangerscraft:astro_magnum",
 			"title": " ",
 			"text": "The Space Rangers main side arm"
 		},
 		{
 			"type": "patchouli:crafting",
-			"recipe": "powerrangerscraft:in_space/astro_blaster_2",
-			"item": "powerrangerscraft:astro_blaster_2",
+			"recipe": "powerrangerscraft:in_space/astro_shot",
+			"item": "powerrangerscraft:astro_shot",
 			"title": " ",
 			"text": "The Space Rangers main side arm"
 		},
 		{
 			"type": "patchouli:crafting",
-			"recipe": "powerrangerscraft:in_space/astro_blaster_combo",
-			"item": "powerrangerscraft:astro_blaster_combo",
+			"recipe": "powerrangerscraft:in_space/astro_blaster",
+			"item": "powerrangerscraft:astro_blaster",
 			"title": " ",
 			"text": "The Space Rangers main side arm"
 		}

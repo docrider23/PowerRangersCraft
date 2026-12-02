@@ -14,7 +14,7 @@
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "powerrangerscraft:saban",
+  "parent": "powerrangerscraft:in_space/space_psycho",
   "criteria": {
     "in_space_red": {
       "trigger": "minecraft:inventory_changed",
@@ -39,6 +39,151 @@
             "feet": {
               "items": [
                 "powerrangerscraft:red_astro_morpher"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "in_space_black": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:black_astro_morpher"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "in_space_blue": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:blue_astro_morpher"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "in_space_yellow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:yellow_astro_morpher"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "in_space_pink": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:pink_astro_morpher"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "in_space_silver": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "head": {
+              "items": [
+                "powerrangerscraft:in_space_head"
+              ]
+            },
+            "chest": {
+              "items": [
+                "powerrangerscraft:in_space_torso"
+              ]
+            },
+            "legs": {
+              "items": [
+                "powerrangerscraft:in_space_legs"
+              ]
+            },
+            "feet": {
+              "items": [
+                "powerrangerscraft:digimorpher"
               ]
             }
           }

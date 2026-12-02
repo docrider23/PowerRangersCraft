@@ -28,6 +28,7 @@ import net.minecraft.world.item.component.ItemContainerContents;
 import net.minecraft.world.level.Level;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.registries.DeferredItem;
+import software.bernie.geckolib.animation.AnimationProcessor;
 import software.bernie.geckolib.animation.AnimationState;
 import software.bernie.geckolib.cache.texture.AutoGlowingTexture;
 
@@ -318,7 +319,7 @@ public class RangerChangerItem extends RangerArmorItem{
         return "blank";
     }
 
-    public void setCustomAnimations(RangerArmorItem an, long instanceId, AnimationState<RangerArmorItem> state) {
+    public void setCustomAnimations(RangerArmorItem an, long instanceId, AnimationState<RangerArmorItem> state, AnimationProcessor<RangerArmorItem> processor) {
 
     }
 

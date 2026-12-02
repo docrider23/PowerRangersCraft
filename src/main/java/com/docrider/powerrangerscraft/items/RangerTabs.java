@@ -520,6 +520,9 @@ public class RangerTabs {
             event.accept(MobsCore.PIRANHATRONS_SPAWN_EGG);
             event.accept(MobsCore.BLUE_SENTURION_EVIL_SPAWN_EGG);
 
+            event.accept(MobsCore.CRATERITE_SPAWN_EGG);
+            event.accept(MobsCore.PSYCHO_RANGER_SPAWN_EGG);
+
             event.accept(MobsCore.SWABBIES_SPAWN_EGG);
             event.accept(MobsCore.STINGWINGERS_SPAWN_EGG);
             event.accept(MobsCore.MAGNA_DEFENDER_SPAWN_EGG);

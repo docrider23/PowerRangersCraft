@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "in_space_pink",
+  "ingredients": [
+	{
+      "item": "powerrangerscraft:satellite_stunner"
+    },
+	{
+      "item": "powerrangerscraft:astro_magnum"
+    },
+	{
+      "item": "powerrangerscraft:astro_shot"
+    }
+  ],
+  "result": {
+    "id": "powerrangerscraft:satellite_stunner_booster"
+  }
+}

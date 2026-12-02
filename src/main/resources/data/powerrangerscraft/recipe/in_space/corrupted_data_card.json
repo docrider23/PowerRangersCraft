@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "in_space",
+  "ingredients": [
+	{
+      "item": "powerrangerscraft:silver_data_card"
+    },
+    [
+	  {
+        "item": "powerrangerscraft:psycho_red_data_card"
+      },
+      {
+        "item": "powerrangerscraft:psycho_black_data_card"
+      },
+      {
+        "item": "powerrangerscraft:psycho_blue_data_card"
+      },
+      {
+        "item": "powerrangerscraft:psycho_yellow_data_card"
+      },
+      {
+        "item": "powerrangerscraft:psycho_pink_data_card"
+      }
+    ]
+  ],
+  "result": {
+    "id": "powerrangerscraft:corrupted_data_card"
+  }
+}

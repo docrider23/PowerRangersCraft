@@ -38,15 +38,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "powerrangerscraft:megaforce_logo",
-          "functions": [
-            {
-              "function": "minecraft:explosion_decay"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "powerrangerscraft:super_megaforce_logo",
           "functions": [
             {

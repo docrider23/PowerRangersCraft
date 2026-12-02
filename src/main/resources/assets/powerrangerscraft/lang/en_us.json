@@ -58,6 +58,11 @@
   "item.powerrangerscraft.piranhatron_spawn_egg": "Piranhatrons Spawn Egg",
   "item.powerrangerscraft.blue_senturion_evil_spawn_egg":"Reprogrammed Blue Senturion Spawn Egg",
 
+  "entity.powerrangerscraft.craterite": "Craterites",
+  "entity.powerrangerscraft.psycho_ranger": "Psycho Ranger",
+  "item.powerrangerscraft.craterite_spawn_egg": "Craterites Spawn Egg",
+  "item.powerrangerscraft.psycho_ranger_spawn_egg": "Psycho Ranger Spawn Egg",
+
   "entity.powerrangerscraft.swabbies": "Swabbies",
   "entity.powerrangerscraft.stingwinger": "Stingwingers",
   "entity.powerrangerscraft.magna_defender": "Magna Defender",
@@ -157,6 +162,7 @@
   "item.powerrangerscraft.goldar_sword": "Goldar's Sword",
   "item.powerrangerscraft.cog_spear": "Cogs Spear",
   "item.powerrangerscraft.chromites_sword":"Chromites Sword",
+  "item.powerrangerscraft.craterite_sword": "Craterite Sword",
   "item.powerrangerscraft.swabbies_cutlass": "Swabbies Cutlass",
   "item.powerrangerscraft.stingwingers_stinger": "Stingwingers Stinger",
   "item.powerrangerscraft.batlings_sword": "Batlings Sword",
@@ -363,6 +369,9 @@
   "tab.powerrangerscraft.in_space": "In Space",
 
   "item.powerrangerscraft.in_space_logo": "In Space Logo",
+  "item.powerrangerscraft.psycho_ranger_logo": "Psycho Ranger Logo",
+  "item.powerrangerscraft.data_card": "Data Card",
+  "item.powerrangerscraft.corrupted_data_card": "Corrupted Data Card",
 
   "item.powerrangerscraft.in_space_head": "In Space Helmet",
   "item.powerrangerscraft.in_space_torso": "In Space Chestplate",
@@ -375,12 +384,28 @@
   "item.powerrangerscraft.pink_astro_morpher": "Astro Morpher",
   "item.powerrangerscraft.digimorpher": "Digimorpher",
 
+  "item.powerrangerscraft.psycho_red_belt": "Psycho Red Belt",
+  "item.powerrangerscraft.psycho_black_belt": "Psycho Black Belt",
+  "item.powerrangerscraft.psycho_blue_belt": "Psycho Blue Belt",
+  "item.powerrangerscraft.psycho_yellow_belt": "Psycho Yellow Belt",
+  "item.powerrangerscraft.psycho_pink_belt": "Psycho Pink Belt",
+  "item.powerrangerscraft.psycho_silver_belt": "Psycho Silver Belt",
+
   "item.powerrangerscraft.red_data_card": "Red Data Card",
   "item.powerrangerscraft.black_data_card": "Black Data Card",
   "item.powerrangerscraft.blue_data_card": "Blue Data Card",
   "item.powerrangerscraft.yellow_data_card": "Yellow Data Card",
   "item.powerrangerscraft.pink_data_card": "Pink Data Card",
   "item.powerrangerscraft.silver_data_card": "Silver Data Card",
+
+  "item.powerrangerscraft.psycho_red_data_card": "Psycho Red Data Card",
+  "item.powerrangerscraft.psycho_black_data_card": "Psycho Black Data Card",
+  "item.powerrangerscraft.psycho_blue_data_card": "Psycho Blue Data Card",
+  "item.powerrangerscraft.psycho_yellow_data_card": "Psycho Yellow Data Card",
+  "item.powerrangerscraft.psycho_pink_data_card": "Psycho Pink Data Card",
+
+  "item.powerrangerscraft.stealth_data_card": "Stealth Data Card",
+  "item.powerrangerscraft.battlizer_gauntlet": "Battlizer Gauntlet",
 
   "powerrangerscraft.name.in_space_red": "Ranger: §cRed Ranger",
   "powerrangerscraft.name.in_space_black": "Ranger: §8Black Ranger",
@@ -391,9 +416,22 @@
   "powerrangerscraft:stealth_data_card.form": "Form: Stealth Mode",
   "powerrangerscraft:battlizer_data_card.form": "Battlized Armor",
 
-  "item.powerrangerscraft.astro_blaster_1": "Astro Blaster",
-  "item.powerrangerscraft.astro_blaster_2": "Astro Blaster",
-  "item.powerrangerscraft.astro_blaster_combo": "Astro Blaster (Combo Mode)",
+  "powerrangerscraft.name.psycho_red": "Ranger: §cPsycho Red",
+  "powerrangerscraft.name.psycho_black": "Ranger: §8Psycho Black",
+  "powerrangerscraft.name.psycho_blue": "Ranger: §9Psycho Blue",
+  "powerrangerscraft.name.psycho_yellow": "Ranger: §ePsycho Yellow",
+  "powerrangerscraft.name.psycho_pink": "Ranger: §dPsycho Pink",
+  "powerrangerscraft.name.psycho_silver": "Ranger: §7Psycho Silver",
+
+  "powerrangerscraft:red_data_card_psycho.form": "Disguised as Red Ranger",
+  "powerrangerscraft:black_data_card_psycho.form": "Disguised as Black Ranger",
+  "powerrangerscraft:blue_data_card_psycho.form": "Disguised as Blue Ranger",
+  "powerrangerscraft:yellow_data_card_psycho.form": "Disguised as Yellow Ranger",
+  "powerrangerscraft:pink_data_card_psycho.form": "Disguised as Pink Ranger",
+
+  "item.powerrangerscraft.astro_magnum": "Astro Magnum",
+  "item.powerrangerscraft.astro_shot": "Astro Shot",
+  "item.powerrangerscraft.astro_blaster": "Astro Blaster",
 
   "item.powerrangerscraft.spiral_saber": "Spiral Saber",
   "item.powerrangerscraft.lunar_lance": "Lunar Lance",
@@ -411,6 +449,13 @@
   "item.powerrangerscraft.quadro_blaster": "Quadro Blaster",
 
   "item.powerrangerscraft.super_silverizer": "Super Silverizer",
+
+  "item.powerrangerscraft.psycho_sword": "Psycho Sword",
+  "item.powerrangerscraft.psycho_rod": "Psycho Rod",
+  "item.powerrangerscraft.psycho_axe": "Psycho Axe",
+  "item.powerrangerscraft.psycho_sling": "Psycho Sling",
+  "item.powerrangerscraft.psycho_bow": "Psycho Bow",
+  "item.powerrangerscraft.psycho_silverizer": "Psycho Silverizer",
 
   //07 Lost Galaxy
   "tab.powerrangerscraft.lost_galaxy": "Lost Galaxy",
@@ -1901,11 +1946,55 @@
   "advancements.powerrangerscraft.signal_whistle.title": "Stop in the Name of Me!",
   "advancements.powerrangerscraft.phantom_ranger_module.desc": "Obtain the Phantom Ranger Module",
   "advancements.powerrangerscraft.phantom_ranger_module.title": "It Keeps Him Here!",
-
+  
+  "advancements.powerrangerscraft.space_psycho.desc": "Change into each member of the Space Ranger Team and the Psycho Rangers",
+  "advancements.powerrangerscraft.space_psycho.title": "Space Rangers VS Psycho Rangers",
   "advancements.powerrangerscraft.in_space.desc": "Change into each member of the Space Ranger Team",
   "advancements.powerrangerscraft.in_space.title": "Power Rangers In Space",
+  "advancements.powerrangerscraft.psycho_ranger.desc": "Change into each member of the Psycho Rangers",
+  "advancements.powerrangerscraft.psycho_ranger.title": "We are the Psycho Rangers!",
+
   "advancements.powerrangerscraft.in_space_red.title": "Power Red!",
   "advancements.powerrangerscraft.in_space_red.desc": "Change into the Red Space Ranger",
+  "advancements.powerrangerscraft.in_space_black.title": "Power Black!",
+  "advancements.powerrangerscraft.in_space_black.desc": "Change into the Black Space Ranger",
+  "advancements.powerrangerscraft.in_space_blue.title": "Power Blue!",
+  "advancements.powerrangerscraft.in_space_blue.desc": "Change into the Blue Space Ranger",
+  "advancements.powerrangerscraft.in_space_yellow.title": "Power Yellow!",
+  "advancements.powerrangerscraft.in_space_yellow.desc": "Change into the Yellow Space Ranger",
+  "advancements.powerrangerscraft.in_space_pink.title": "Power Pink!",
+  "advancements.powerrangerscraft.in_space_pink.desc": "Change into the Pink Space Ranger",
+  "advancements.powerrangerscraft.in_space_silver.title": "Power Silver!",
+  "advancements.powerrangerscraft.in_space_silver.desc": "Change into the Silver Space Ranger",
+
+  "advancements.powerrangerscraft.space_psycho_silver.desc": "Change into Psycho Silver as Space Silver",
+  "advancements.powerrangerscraft.space_psycho_silver.title": "Five of a Kind",
+
+  "advancements.powerrangerscraft.battlizer.desc": "Change into the Battlized Armor",
+  "advancements.powerrangerscraft.battlizer.title": "The Delta Discovery",
+  "advancements.powerrangerscraft.stealth.desc": "Change into the Stealth Armor",
+  "advancements.powerrangerscraft.stealth.title": "Omega-level Stealth",
+
+  "advancements.powerrangerscraft.astro_morpher.desc": "Obtain any Astro Morpher",
+  "advancements.powerrangerscraft.astro_morpher.title": "Let's Rocket!",
+  "advancements.powerrangerscraft.digimorpher.desc": "Obtain Space Silver's Digimorpher",
+  "advancements.powerrangerscraft.digimorpher.title": "Let's Rocket!",
+
+  "advancements.powerrangerscraft.psycho_red.desc": "Change into Psycho Red",
+  "advancements.powerrangerscraft.psycho_red.title": "Psycho Red!",
+  "advancements.powerrangerscraft.psycho_black.desc": "Change into Psycho Black",
+  "advancements.powerrangerscraft.psycho_black.title": "Psycho Black!",
+  "advancements.powerrangerscraft.psycho_blue.desc": "Change into Psycho Blue",
+  "advancements.powerrangerscraft.psycho_blue.title": "Psycho Blue!",
+  "advancements.powerrangerscraft.psycho_yellow.desc": "Change into Psycho Yellow",
+  "advancements.powerrangerscraft.psycho_yellow.title": "Psycho Yellow!",
+  "advancements.powerrangerscraft.psycho_pink.desc": "Change into Psycho Pink",
+  "advancements.powerrangerscraft.psycho_pink.title": "Psycho Pink!",
+  "advancements.powerrangerscraft.psycho_silver.desc": "Change into Psycho Silver",
+  "advancements.powerrangerscraft.psycho_silver.title": "Psycho Silver!",
+
+  "advancements.powerrangerscraft.psycho_space.desc": "Change into Fake Space Rangers",
+  "advancements.powerrangerscraft.psycho_space.title": "Rangers Gone Psycho",
 
   "advancements.powerrangerscraft.lost_galaxy.desc": "Change into each member of the Galaxy Ranger Team",
   "advancements.powerrangerscraft.lost_galaxy.title": "Power Rangers Lost Galaxy",

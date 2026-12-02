@@ -38,7 +38,7 @@ public class BattlizerGauntletItem extends BaseItem {
             ItemStack belt = player.getItemBySlot(EquipmentSlot.FEET);
 
             if (belt.getItem() == InSpaceItems.RED_ASTRO_MORPHER.get() && player.isCrouching()) {
-                RangerChangerItem.setFormItem(belt,InSpaceItems.BATTLIZER_DATA_CARD.get(),2);
+                RangerChangerItem.setFormItem(belt,InSpaceItems.BATTLIZER_DATA_CARD.get(),1);
             }
         }
         return InteractionResultHolder.pass(player.getItemInHand(usedHand));

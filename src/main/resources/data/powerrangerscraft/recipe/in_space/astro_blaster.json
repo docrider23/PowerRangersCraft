@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "in_space",
+  "ingredients": [
+	{
+      "item": "powerrangerscraft:astro_magnum"
+    },
+	{
+      "item": "powerrangerscraft:astro_shot"
+    }
+  ],
+  "result": {
+    "id": "powerrangerscraft:astro_blaster"
+  }
+}

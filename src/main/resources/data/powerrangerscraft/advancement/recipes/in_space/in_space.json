@@ -1,0 +1,31 @@
+{
+  "parent": "powerrangerscraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "powerrangerscraft:in_space/in_space_head",
+      "powerrangerscraft:in_space/in_space_torso",
+      "powerrangerscraft:in_space/in_space_legs",
+      "powerrangerscraft:in_space/astro_shot",
+      "powerrangerscraft:in_space/astro_magnum",
+      "powerrangerscraft:in_space/astro_blaster",
+      "powerrangerscraft:in_space/battlizer_gauntlet"
+    ]
+  },
+  "criteria": {
+    "has_logo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "powerrangerscraft:data_card"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_logo"
+    ]
+  ]
+}

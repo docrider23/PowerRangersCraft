@@ -73,6 +73,9 @@ public class EffectCore {
     public static final Holder<MobEffect>  EXPLOSIONPUNCH= EFFECT.register("explosion_punch",
             () -> new BasicEffect(MobEffectCategory.BENEFICIAL, 0xf7c208));
 
+    public static final Holder<MobEffect> ELECTRIC_SHOCK = EFFECT.register("electric_shock",
+            () -> new ElectricShockEffect(MobEffectCategory.HARMFUL, 0x76ecff));
+
     public static final Holder<MobEffect>  REFLECT= EFFECT.register("reflect",
             () -> new BasicEffect(MobEffectCategory.BENEFICIAL, 0xd1d1d1));
 
@@ -128,6 +131,11 @@ public class EffectCore {
     public static final Holder<MobEffect> FORM_LOCK = EFFECT.register("form_lock",
             () -> new UncurableEffect(MobEffectCategory.HARMFUL, 0xffffff));
 
+    public static final Holder<MobEffect> RADAR = EFFECT.register("radar",
+            () -> new RadarEffect(MobEffectCategory.BENEFICIAL, 0x1d8519));
+
+    public static final Holder<MobEffect> STEALTH = EFFECT.register("stealth",
+            () -> new StealthEffect(MobEffectCategory.BENEFICIAL, 0x8f62e8));
 
     public static void register(IEventBus eventBus) {
         EFFECT.register(eventBus);

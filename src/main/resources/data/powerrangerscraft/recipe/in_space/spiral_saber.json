@@ -3,21 +3,21 @@
   "group": "in_space_red",
   "pattern": [
     "aaa",
-    "acb",
-	"aaa"
+    "aba",
+	"aca"
   ],
   "key": {
     "a": {
-      "item": "powerrangerscraft:in_space_logo"
+      "item": "powerrangerscraft:data_card"
     },
 	"b": {
-	  "item": "powerrangerscraft:red_data_card"
-	},
+      "item": "powerrangerscraft:red_data_card"
+    },
 	"c": {
       "item": "powerrangerscraft:base_sword"
     }
   },
   "result": {
-    "id": "powerrangerscraft:astro_blaster_2"
+    "id": "powerrangerscraft:spiral_saber"
   }
 }

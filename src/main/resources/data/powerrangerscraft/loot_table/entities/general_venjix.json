@@ -105,7 +105,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "powerrangerscraft:in_space_logo",
+          "name": "powerrangerscraft:data_card",
           "weight": 5,
           "functions": [
             {

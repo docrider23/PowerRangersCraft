@@ -21,7 +21,8 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "powerrangerscraft:robo_morpher_dark"
+          "name": "powerrangerscraft:robo_morpher",
+          "weight": 1
         },
         {
           "type": "minecraft:empty",

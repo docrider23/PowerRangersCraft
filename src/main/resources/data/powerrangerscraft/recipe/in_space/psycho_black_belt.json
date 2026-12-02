@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "psycho_black",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "powerrangerscraft:data_card"
+    },
+    "b": {
+      "item": "powerrangerscraft:psycho_black_data_card"
+    }
+  },
+  "result": {
+    "id": "powerrangerscraft:psycho_black_belt"
+  }
+}

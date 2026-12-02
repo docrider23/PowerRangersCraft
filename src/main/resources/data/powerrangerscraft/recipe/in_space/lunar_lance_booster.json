@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "in_space_black",
+  "ingredients": [
+	{
+      "item": "powerrangerscraft:lunar_lance"
+    },
+	{
+      "item": "powerrangerscraft:astro_magnum"
+    },
+	{
+      "item": "powerrangerscraft:astro_shot"
+    }
+  ],
+  "result": {
+    "id": "powerrangerscraft:lunar_lance_booster"
+  }
+}

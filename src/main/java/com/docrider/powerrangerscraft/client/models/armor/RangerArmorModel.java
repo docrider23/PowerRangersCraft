@@ -172,7 +172,7 @@ public class RangerArmorModel<T extends RangerArmorItem> extends GeoModel<T> {
             }
 
             if (RIDER.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RangerChangerItem belt) {
-                belt.setCustomAnimations(an, instanceId, (AnimationState<RangerArmorItem>) state);
+                belt.setCustomAnimations(an, instanceId, (AnimationState<RangerArmorItem>) state,(AnimationProcessor<RangerArmorItem>) getAnimationProcessor());
 
                 GeoBone parkaGhost = getAnimationProcessor().getBone("parkaGhost");
                 if (parkaGhost != null) {

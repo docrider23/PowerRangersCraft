@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "in_space_blue",
+  "ingredients": [
+	{
+      "item": "powerrangerscraft:astro_axe"
+    },
+	{
+      "item": "powerrangerscraft:astro_magnum"
+    },
+	{
+      "item": "powerrangerscraft:astro_shot"
+    }
+  ],
+  "result": {
+    "id": "powerrangerscraft:astro_axe_booster"
+  }
+}

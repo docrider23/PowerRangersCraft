@@ -6,10 +6,10 @@
   ],
   "key": {
 	"a": {
-      "item": "powerrangerscraft:astro_blaster_combo"
+      "item": "powerrangerscraft:spiral_saber_booster"
     }
   },
   "result": {
-    "id": "powerrangerscraft:astro_blaster_1"
+    "id": "powerrangerscraft:astro_blaster"
   }
 }

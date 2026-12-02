@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "in_space",
+  "ingredients": [
+    {
+      "item": "powerrangerscraft:data_card"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "result": {
+    "id": "powerrangerscraft:in_space_logo"
+  }
+}

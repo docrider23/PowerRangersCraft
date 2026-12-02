@@ -26,6 +26,11 @@
         },
         {
           "type": "minecraft:item",
+          "name": "powerrangerscraft:stealth_data_card",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
           "weight": 5,
           "name": "powerrangerscraft:omega_logo",
           "functions": [

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "in_space",
+  "pattern": [
+    "aca",
+    "cbc",
+	"aca"
+  ],
+  "key": {
+    "a": {
+      "item": "powerrangerscraft:data_card"
+    },
+	"b": {
+      "item": "minecraft:diamond"
+    },
+	"c": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "powerrangerscraft:battlizer_gauntlet"
+  }
+}
